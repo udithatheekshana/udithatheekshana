@@ -65,9 +65,4 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=udithatheekshana"/>
 </p>
 
-<style>
-img:hover {
-  transform: scale(1.1);
-  transition: 0.2s;
-}
-</style>
+
